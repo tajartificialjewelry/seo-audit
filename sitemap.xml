@@ -1,10 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/tools.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/guides.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/about.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/contact.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/privacy.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/terms.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://tajartificialjewelry.com/</loc><lastmod>2026-12-02</lastmod><priority>1.0</priority><image:image><image:loc>https://tajartificialjewelry.com/uploads/d6450854254477e5d1909d2954db24ce.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/34ccbc9b3424c9cf2daede0257c56415.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/3ca4fefd9c8d4210ab03f42ca85dcab1.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/d01d6ac778b21477c627b6f067ac8973.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/bc602b22d38deeb577c160526512624b.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/7d8207789626386521d3a5085c299143.jpg</image:loc></image:image></url>
+  <url><loc>https://tajartificialjewelry.com/products/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority><image:image><image:loc>https://tajartificialjewelry.com/uploads/d6450854254477e5d1909d2954db24ce.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/34ccbc9b3424c9cf2daede0257c56415.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/3ca4fefd9c8d4210ab03f42ca85dcab1.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/d01d6ac778b21477c627b6f067ac8973.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/bc602b22d38deeb577c160526512624b.jpg</image:loc></image:image><image:image><image:loc>https://tajartificialjewelry.com/uploads/7d8207789626386521d3a5085c299143.jpg</image:loc></image:image></url>
+  <url><loc>https://tajartificialjewelry.com/about/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tajartificialjewelry.com/contact/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tajartificialjewelry.com/faq/</loc><lastmod>2026-12-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tajartificialjewelry.com/delivery/</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
+  <url><loc>https://tajartificialjewelry.com/privacy/</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
+  <url><loc>https://tajartificialjewelry.com/category/necklace-sets/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tajartificialjewelry.com/category/earrings/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tajartificialjewelry.com/category/bangles/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tajartificialjewelry.com/category/bridal/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tajartificialjewelry.com/category/bracelet/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tajartificialjewelry.com/category/pendant/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tajartificialjewelry.com/product/bracelet/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority><image:image><image:loc>https://tajartificialjewelry.com/uploads/d6450854254477e5d1909d2954db24ce.jpg</image:loc></image:image></url>
+  <url><loc>https://tajartificialjewelry.com/product/pendant/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority><image:image><image:loc>https://tajartificialjewelry.com/uploads/34ccbc9b3424c9cf2daede0257c56415.jpg</image:loc></image:image></url>
+  <url><loc>https://tajartificialjewelry.com/product/earring/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority><image:image><image:loc>https://tajartificialjewelry.com/uploads/3ca4fefd9c8d4210ab03f42ca85dcab1.jpg</image:loc></image:image></url>
+  <url><loc>https://tajartificialjewelry.com/product/earring-2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority><image:image><image:loc>https://tajartificialjewelry.com/uploads/d01d6ac778b21477c627b6f067ac8973.jpg</image:loc></image:image></url>
+  <url><loc>https://tajartificialjewelry.com/product/locket/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority><image:image><image:loc>https://tajartificialjewelry.com/uploads/bc602b22d38deeb577c160526512624b.jpg</image:loc></image:image></url>
+  <url><loc>https://tajartificialjewelry.com/product/locket-2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority><image:image><image:loc>https://tajartificialjewelry.com/uploads/7d8207789626386521d3a5085c299143.jpg</image:loc></image:image></url>
+  <url><loc>https://tajartificialjewelry.com/product/royal-kundan-set/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tajartificialjewelry.com/product/classic-jhumka/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tajartificialjewelry.com/product/bridal-bangles/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tajartificialjewelry.com/product/maharani-bridal-set/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 </urlset>
